@@ -1,0 +1,13 @@
+:root{--bg:#050C18;--panel:#0C1B30;--garis:#1C355A;--teks:#E2E8F0;--redup:#94A3B8;--cyan:#22D3EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--teks);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 80px}
+header{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;border-bottom:1px solid var(--garis);padding-bottom:16px;margin-bottom:28px}
+header b{font-size:20px;margin-right:auto}
+a{color:var(--cyan)}
+h1{font-size:30px;line-height:1.25;margin:0 0 6px}
+h2{font-size:20px;margin:32px 0 8px;color:var(--cyan)}
+.redup{color:var(--redup);font-size:15px}
+.kartu{background:var(--panel);border:1px solid var(--garis);border-radius:14px;padding:16px 20px;margin:18px 0}
+footer{margin-top:48px;border-top:1px solid var(--garis);padding-top:16px;color:var(--redup);font-size:14px}
+li{margin:4px 0}
